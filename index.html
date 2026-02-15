@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para Ti Yaneth 💜</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #7b2cbf, #9d4edd, #c77dff, #e0aaff);
+    color:white;
+    text-align:center;
+    overflow-x:hidden;
+}
+
+/* CONTENEDOR GENERAL */
+.container{
+    padding:40px 20px;
+}
+
+/* TITULO */
+h1{
+    font-size:2.8em;
+    margin-bottom:30px;
+    animation: fadeIn 2s ease-in-out;
+    text-shadow: 0 0 15px rgba(255,255,255,0.6);
+}
+
+/* CARTA */
+.carta{
+    max-width:750px;
+    margin:0 auto 60px auto;
+    padding:40px;
+    background: rgba(255,255,255,0.12);
+    border-radius:30px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+    line-height:1.9;
+    font-size:1.15em;
+    text-align:center;
+    animation: fadeIn 3s ease-in-out;
+}
+
+/* ESPACIADO MÁS LIMPIO */
+.carta p{
+    margin-bottom:22px;
+}
+
+/* FIRMA */
+.firma{
+    margin-top:40px;
+    font-weight:bold;
+    font-size:1.1em;
+}
+
+/* VIDEO */
+.video-container{
+    display:flex;
+    justify-content:center;
+    margin-bottom:80px;
+}
+
+.video-wrapper{
+    width:90%;
+    max-width:700px;
+    aspect-ratio:16/9;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 15px 40px rgba(0,0,0,0.4);
+}
+
+.video-wrapper iframe{
+    width:100%;
+    height:100%;
+    border:0;
+}
+.video-boton{
+    display:inline-block;
+    padding:18px 35px;
+    background:#9d4edd;
+    border-radius:30px;
+    text-decoration:none;
+    color:white;
+    font-size:1.1em;
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+    transition:0.3s;
+}
+
+.video-boton:hover{
+    background:#7b2cbf;
+    transform:scale(1.05);
+}
+
+/* ANIMACION */
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+/* CORAZONES */
+.corazon{
+    position: fixed;
+    top:-10px;
+    font-size:18px;
+    animation: caer linear infinite;
+    color:#ff4d6d;
+}
+
+@keyframes caer{
+    0%{ transform: translateY(-10px); opacity:1;}
+    100%{ transform: translateY(110vh); opacity:0;}
+}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+    h1{
+        font-size:1.8em;
+    }
+
+    .carta{
+        padding:25px;
+        font-size:1em;
+        border-radius:25px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>💜 PARA TI MI QUERIDA YANETH 💜</h1>
+
+<div class="carta">
+
+<p><strong>Mi hermosa Yaneth 💕</strong></p>
+
+<p>
+No sé en qué momento dejaste de ser una coincidencia
+y comenzaste a convertirte en mi destino.
+</p>
+
+<p>
+Tu cabello tiene una rebeldía dulce que me encanta.
+Tus ojitos me abrazan sin tocarme.
+Y tus labios… cuando los beso no es solo un beso,
+es un viaje donde mi corazón decide latir únicamente por ti.
+</p>
+
+<p>
+Me encanta cómo me tientas con esa sonrisa traviesa,
+cómo el tiempo se vuelve cómplice cuando estamos juntos,
+y cómo nuestras manos se entienden sin necesidad de palabras.
+No es solo deseo… es conexión.
+</p>
+
+<p>
+Prometo ser paciencia.
+Prometo ser refugio.
+Prometo ser el hombre que protege, sostiene y respeta.
+</p>
+
+<p>
+Mi alma decidió el día que te eligió.
+Y te lo digo sin miedo:
+yo me quedo.
+En tus dudas.
+En tus alegrías.
+Cuando el mundo pese.
+Y cuando la vida nos exija crecer.
+</p>
+
+<p>
+No te amo por costumbre.
+Te amo por decisión.
+No te amo por emoción.
+Te amo por convicción.
+</p>
+
+<p>
+Porque para mí no eres un capítulo…
+eres la historia que quiero escribir completa.
+</p>
+
+<p><strong>Te amo eterno 💍💜</strong></p>
+
+<div class="firma">
+❤️ Siempre tuyo, Carlos ❤️
+</div>
+
+</div>
+
+<div class="video-container">
+    <a href="https://youtu.be/FTGFY4JfRGM" target="_blank" class="video-boton">
+        🎬ME ENSEÑASTE QUE EL AMOR ES INFINITO        (PRESIONA AQUI)💜
+    </a>
+</div>
+
+
+</div>
+
+<script>
+function crearCorazon(){
+    const corazon = document.createElement("div");
+    corazon.classList.add("corazon");
+    corazon.innerHTML = "💖";
+    corazon.style.left = Math.random() * 100 + "vw";
+    corazon.style.animationDuration = (Math.random() * 3 + 3) + "s";
+    document.body.appendChild(corazon);
+
+    setTimeout(()=>{
+        corazon.remove();
+    },6000);
+}
+
+setInterval(crearCorazon, 500);
+</script>
+
+</body>
+</html>
